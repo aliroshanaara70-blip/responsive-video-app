@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive YouTube / DevHub Clone</title>
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+    <link rel="stylesheet" href="styles/video.css">
+</head>
+<body>
+    <header class="header">
+        <div class="left-section">
+            <img class="humburger-menu" src="images/hamburger-menu.svg">
+            <img class="logo" src="images/youtube-logo.svg">
+        </div>
+
+        <div class="middle-section">
+            <input class="search-bar" type="text" placeholder="Search">
+
+            <button class="search-button">
+            <img class="search-btn-icon" src="images/search.svg">
+            <div class="tooltip">Search</div>
+            </button>
+
+            <button class="voice-button">
+            <img class="voice-search-btn-icon" src="images/voice-search-icon.svg">
+            <div class="tooltip">Search with your voice</div>
+            </button>
+        </div>
+
+        <div class="right-section">
+            <div class="upload-container">
+            <img class="upload-icon" src="images/upload.svg">
+            <div class="tooltip">Create</div>
+           </div>
+
+           <div class="youtube-app-container">
+            <img class="youtube-app-icon" src="images/youtube-apps.svg">
+            <div class="tooltip">YouTube Apps</div>
+           </div>
+
+            <div class="notifications-container">
+            <img class="notifications-icon" src="images/notifications.svg">
+            <div class="notifications-counts">3</div>
+            <div class="tooltip">Notifications</div>
+           </div>
+
+           <div class="avatar-container">
+            <img class="avatar" src="images/lisa.jpg" alt="Profile">
+            <div class="tooltip">Profile</div>
+           </div>
+        </div>
+    </header>
+
+    <nav class="sidebar">
+        <div class="sidebar-content">
+            <img class="home-icon" src="images/home.svg">
+            <div class="home">Home</div>
+        </div>
+
+        <div class="sidebar-content">
+            <img class="explore-icon" src="images/explore.svg">
+            <div class="explore">Explore</div>
+        </div>
+
+        <div class="sidebar-content">
+            <img class="subscriptions-icon" src="images/subscriptions.svg">
+            <div class="subscriptions">Subscriptions</div>
+        </div>
+
+        <div class="sidebar-content">
+            <img class="originals-icon" src="images/originals.svg">
+            <div class="originals">Originals</div>
+        </div>
+
+        <div class="sidebar-content">
+            <img class="music-icon" src="images/youtube-music.svg">
+            <div class="music">YouTube Music</div>
+        </div>
+
+        <div class="sidebar-content">
+            <img class="library-icon" src="images/library.svg">
+            <div class="library">Library</div>
+        </div>
+    </nav>
+<main>
+    <section class="video-grid">
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXXH5xTYzRN8isGuLlNZGrPYQ-tNJkY0ANG3hM5njxwyP7MTQbElS46iOxwsPIzlpC1rYjjV1dyYCz4GRpmuHKoIbj79Le3kDAUWaLhWhCrnO605O76Yfam6sOLJlBvjmT_kw&gsessionid=3skqarT3RtIlAEoUx9vzFvp52UcqJgm0YnWPGjcSEwoULb8Fekguvw" target="_blank">
+                <img class="thumbnails" src="images/urban-exploration.jpg">
+                </a>
+                <div class="video-time">14:20</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="http://www.youtube.com/@Urbandoned" target="_blank">
+                        <img class="profile-picture" src="images/Alex.jpg">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/Alex.jpg">
+                        <div class="channel-tooltip-name">Lost Places TV</div>
+                        <div class="channel-tooltip-state">15M subscribers</div>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">
+                        Urban Exploration: Abandoned Places
+                    </p>
+
+                    <p class="video-author">
+                        Lost Places TV
+                    </p>
+
+                    <p class="video-status">
+                        1.2M views &#183; 2 days ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXXCb4hMRioCwKXukc7v4Y6ACeO-47ZiI64X2nYG6NiZ3d3z5ybFg-6zv22jEYRqPtmnzG_le3sfAIm-Tk0PkAlsX7FYUY2cSLUQEEAnNNF4bB20vv9BLLew5e84eN1n5Wwvw&gsessionid=Gw13i_6kFJVDtt9SN0T-iFOCgz-mVPyaP4jdkO0rqhhBl-_3yxZM3g" target="_blank">
+                <img class="thumbnails" src="images/chefs-preparing-pasta-in-a-kitchen-photo.jpg">
+                </a>
+                <div class="video-time">09:55</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="http://www.youtube.com/@YourFoodLab" target="_blank">
+                        <img class="profile-picture" src="images/david.jpg">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/david.jpg">
+                        <div class="channel-tooltip-name">Your Food Lab</div>
+                        <div class="channel-tooltip-state">61.2K subscribers</div>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <p class="video-title">
+                        Advanced Pasta Making Class
+                    </p>
+
+                    <p class="video-author">
+                        Your Food Lab
+                    </p>
+
+                    <p class="video-status">
+                        764K views &#183; 5 hours ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXX0i4E2nl3X6lsVS3dVa7ZpSy9SCPX7GqlQnnn3GYweDsQE1glFMV-JjV9miDoz5ElhzlMeDMvihoOoHeg9XD5hnOxng4rX6y6x1iUa9WX9i5Gghps0pqnYR7SRTs8DZBQdA&gsessionid=TYJOnO0lVC7b1x-YCDrNwip_tTc4rzBODto6SolKUvHyKBTDRQudNw" target="_blank">
+                <img class="thumbnails" src="images/technology-trends.jpg">
+                </a>
+                <div class="video-time">22:18</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="" target="_blank">
+                        <img class="profile-picture" src="images/tech-trend.png">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/tech-trend.png">
+                        <div class="channel-tooltip-name">Gartner</div>
+                        <div class="channel-tooltip-state">82.6K subscribers</div>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <p class="video-title">
+                        Tech Trends 2027: What to Expect
+                    </p>
+
+                    <p class="video-author">
+                        Gartner
+                    </p>
+
+                    <p class="video-status">
+                        920K views &#183; 1 day ago 
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXX35VbwNKFDcA5vnA3DkFFiNDqG4FuDKx7i1tLoX8-VnGKCh8A8KunsZrPvqG0CNCEmroyNxGahJwQjWtYDtF_tllldmzvjGDJxFtZfehmVwNBPo_OCRIxx6hw9pZrQ2KZUQ&gsessionid=9WadsuL3cPCP9bn0khIjFBndDwXm3YlstYdFnwkow9AvuwbYrVOHVQ" target="_blank">
+                <img class="thumbnails" src="images/sunset.jpg">
+                </a>
+                <div class="video-time">18:45</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="http://www.youtube.com/@WilliamPatinoPhotography" target="_blank">
+                        <img class="profile-picture" src="images/robert.jpg">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/robert.jpg">
+                        <div class="channel-tooltip-name">William Patino</div>
+                        <div class="channel-tooltip-state">52.2K subscribers</div>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">
+                        Sunset Photography Tips & Tricks
+                    </p>
+
+                    <p class="video-author">
+                        William Patino
+                    </p>
+
+                    <p class="video-status">
+                        756K views &#183; 3 days ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXXRwwDmNxJSyEjN7lsAKRs8cPv6h_odOi8ZOnys3fZxleMeUuYagVGqeAR6Rsq_NFwju9N9rj02ctel9ypDz2F3zyUXw_3pYBGZNLy4kpAb_QuC8raRuZN_hRD5ufYoM4AvQ&gsessionid=0fECcc10lgVsaNJpllh0K3M7D6Ewl81iQkqs2M1Nu2UNvGjWd9u9TA" target="_blank">
+                <img class="thumbnails" src="images/indie-games.jpg">
+                </a>
+                <div class="video-time">12:03</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="http://www.youtube.com/@apoxfox" target="_blank">
+                        <img class="profile-picture" src="images/sarah.jpg">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/sarah.jpg">
+                        <div class="channel-tooltip-name">Apox Fox</div>
+                        <div class="channel-tooltip-state">35.8K subscribers</div>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">
+                        Indie Games Development Journey
+                    </p>
+
+                    <p class="author-name">
+                        Apox Fox
+                    </p>
+
+                    <p class="video-status">
+                        210K views &#183; 6 hours ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXX9kLJiQKVmG1TPQ_zvIX-0EtX2httwS6unvefsPu6kHtTYnyURHTbsJB0EILdea_Ik3Tg6IAA7v79hTvWkZrU8dDLh-fSwAwZd4gCwO8I3AZDUWhyRgngpvt4DBXetcNGeQ&gsessionid=fXou3kvlohKgyrGtcPFZxHeVXwDANHMRl6hJRxMKH3sbFQllHMPl4w" target="_blank">
+                <img class="thumbnails" src="images/healthy-meal.jpg">
+                </a>
+                <div class="video-time">07:12</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="http://www.youtube.com/@CulinaryChaser" target="_blank">
+                        <img class="profile-picture" src="images/maria.jpg">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/maria.jpg">
+                        <div class="channel-tooltip-name">Culinary Chaser</div>
+                        <div class="channel-tooltip-state">66.8K subscribers</div>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">
+                        Healthy Meal Prep Ideas for the Week
+                    </p>
+
+                    <p class="video-author">
+                        Culinary Chaser
+                    </p>
+
+                    <p class="video-status">
+                        670K views &#183; 4 days ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXXH5xTYzRN8isGuLlNZGrPYQ-tNJkY0ANG3hM5njxwyP7MTQbElS46iOxwsPIzlpC1rYjjV1dyYCz4GRpmuHKoIbj79Le3kDAUWaLhWhCrnO605O76Yfam6sOLJlBvjmT_kw&gsessionid=3skqarT3RtIlAEoUx9vzFvp52UcqJgm0YnWPGjcSEwoULb8Fekguvw" target="_blank">
+                <img class="thumbnails" src="images/urban-exploration.jpg">
+                </a>
+                <div class="video-time">14:20</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="http://www.youtube.com/@Urbandoned" target="_blank">
+                        <img class="profile-picture" src="images/Alex.jpg">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/Alex.jpg">
+                        <div class="channel-tooltip-name">Lost Places TV</div>
+                        <div class="channel-tooltip-state">15M subscribers</div>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">
+                        Urban Exploration: Abandoned Places
+                    </p>
+
+                    <p class="video-author">
+                        Lost Places TV
+                    </p>
+
+                    <p class="video-status">
+                        1.2M views &#183; 2 days ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXXCb4hMRioCwKXukc7v4Y6ACeO-47ZiI64X2nYG6NiZ3d3z5ybFg-6zv22jEYRqPtmnzG_le3sfAIm-Tk0PkAlsX7FYUY2cSLUQEEAnNNF4bB20vv9BLLew5e84eN1n5Wwvw&gsessionid=Gw13i_6kFJVDtt9SN0T-iFOCgz-mVPyaP4jdkO0rqhhBl-_3yxZM3g" target="_blank">
+                <img class="thumbnails" src="images/chefs-preparing-pasta-in-a-kitchen-photo.jpg">
+                </a>
+                <div class="video-time">09:55</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="http://www.youtube.com/@YourFoodLab" target="_blank">
+                        <img class="profile-picture" src="images/david.jpg">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/david.jpg">
+                        <div class="channel-tooltip-name">Your Food Lab</div>
+                        <div class="channel-tooltip-state">61.2K subscribers</div>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <p class="video-title">
+                        Advanced Pasta Making Class
+                    </p>
+
+                    <p class="video-author">
+                        Your Food Lab
+                    </p>
+
+                    <p class="video-status">
+                        764K views &#183; 5 hours ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXX0i4E2nl3X6lsVS3dVa7ZpSy9SCPX7GqlQnnn3GYweDsQE1glFMV-JjV9miDoz5ElhzlMeDMvihoOoHeg9XD5hnOxng4rX6y6x1iUa9WX9i5Gghps0pqnYR7SRTs8DZBQdA&gsessionid=TYJOnO0lVC7b1x-YCDrNwip_tTc4rzBODto6SolKUvHyKBTDRQudNw" target="_blank">
+                <img class="thumbnails" src="images/technology-trends.jpg">
+                </a>
+                <div class="video-time">22:18</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="" target="_blank">
+                        <img class="profile-picture" src="images/tech-trend.png">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/tech-trend.png">
+                        <div class="channel-tooltip-name">Gartner</div>
+                        <div class="channel-tooltip-state">82.6K subscribers</div>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <p class="video-title">
+                        Tech Trends 2027: What to Expect
+                    </p>
+
+                    <p class="video-author">
+                        Gartner
+                    </p>
+
+                    <p class="video-status">
+                        920K views &#183; 1 day ago 
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXX35VbwNKFDcA5vnA3DkFFiNDqG4FuDKx7i1tLoX8-VnGKCh8A8KunsZrPvqG0CNCEmroyNxGahJwQjWtYDtF_tllldmzvjGDJxFtZfehmVwNBPo_OCRIxx6hw9pZrQ2KZUQ&gsessionid=9WadsuL3cPCP9bn0khIjFBndDwXm3YlstYdFnwkow9AvuwbYrVOHVQ" target="_blank">
+                <img class="thumbnails" src="images/sunset.jpg">
+                </a>
+                <div class="video-time">18:45</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="http://www.youtube.com/@WilliamPatinoPhotography" target="_blank">
+                        <img class="profile-picture" src="images/robert.jpg">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/robert.jpg">
+                        <div class="channel-tooltip-name">William Patino</div>
+                        <div class="channel-tooltip-state">52.2K subscribers</div>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">
+                        Sunset Photography Tips & Tricks
+                    </p>
+
+                    <p class="video-author">
+                        William Patino
+                    </p>
+
+                    <p class="video-status">
+                        756K views &#183; 3 days ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXXRwwDmNxJSyEjN7lsAKRs8cPv6h_odOi8ZOnys3fZxleMeUuYagVGqeAR6Rsq_NFwju9N9rj02ctel9ypDz2F3zyUXw_3pYBGZNLy4kpAb_QuC8raRuZN_hRD5ufYoM4AvQ&gsessionid=0fECcc10lgVsaNJpllh0K3M7D6Ewl81iQkqs2M1Nu2UNvGjWd9u9TA" target="_blank">
+                <img class="thumbnails" src="images/indie-games.jpg">
+                </a>
+                <div class="video-time">12:03</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="http://www.youtube.com/@apoxfox" target="_blank">
+                        <img class="profile-picture" src="images/sarah.jpg">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/sarah.jpg">
+                        <div class="channel-tooltip-name">Apox Fox</div>
+                        <div class="channel-tooltip-state">35.8K subscribers</div>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">
+                        Indie Games Development Journey
+                    </p>
+
+                    <p class="video-author">
+                        Apox Fox
+                    </p>
+
+                    <p class="video-status">
+                        210K views &#183; 6 hours ago
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-cards">
+            <div class="thumbnails-rows">
+                <a class="video-title-link" href="https://www.google.com/goto?url=CAESZgHEIkXX9kLJiQKVmG1TPQ_zvIX-0EtX2httwS6unvefsPu6kHtTYnyURHTbsJB0EILdea_Ik3Tg6IAA7v79hTvWkZrU8dDLh-fSwAwZd4gCwO8I3AZDUWhyRgngpvt4DBXetcNGeQ&gsessionid=fXou3kvlohKgyrGtcPFZxHeVXwDANHMRl6hJRxMKH3sbFQllHMPl4w" target="_blank">
+                <img class="thumbnails" src="images/healthy-meal.jpg">
+                </a>
+                <div class="video-time">07:12</div>
+            </div>
+
+            <div class="video-grid-info">
+                <div class="profile-picture-container">
+                    <a href="http://www.youtube.com/@CulinaryChaser" target="_blank">
+                        <img class="profile-picture" src="images/maria.jpg">
+                    </a>
+
+                    <div class="channel-tooltip">
+                        <img class="channel-tooltip-picture" src="images/maria.jpg">
+                        <div class="channel-tooltip-name">Culinary Chaser</div>
+                        <div class="channel-tooltip-state">66.8K subscribers</div>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <p class="video-title">
+                        Healthy Meal Prep Ideas for the Week
+                    </p>
+
+                    <p class="video-author">
+                        Culinary Chaser
+                    </p>
+
+                    <p class="video-status">
+                        670K views &#183; 4 days ago
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>

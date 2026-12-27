@@ -1,0 +1,108 @@
+.sidebar {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 60px;
+    width: 76px;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+    align-items: center;
+    padding-top: 12px;
+    border-right: 1px solid rgba(100, 100, 100, 0.2);
+    background-color: white;
+}
+
+.sidebar-content div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 64px;
+    font-size: 10px;
+    cursor: pointer;
+    margin-bottom: 12px;
+    transition: background-color 0.15s;
+}
+
+.sidebar div:hover {
+    background-color: #f2f2f2;
+}
+
+.sidebar-content img {
+    height: 24px;
+    margin-bottom: 6.5px;
+}
+
+@media (max-width: 1200px) {
+    .sidebar {
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        top: 55px;
+        background-color: white;
+        width: 72px;
+        z-index: 200;
+        padding-top: 5px;
+    }
+
+    .sidebar-content {
+        height: 74px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        cursor: pointer;
+    }
+
+    .sidebar-content:hover {
+        background-color: rgb(235, 235, 235);
+    }
+
+    .sidebar-content img {
+        height: 24px;
+        margin-bottom: 4px;
+    }
+
+    .sidebar-content div {
+        font-size: 10px;
+    }
+
+}
+
+@media (min-width: 1200.1px) {
+    .sidebar {
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        top: 55px;
+        background-color: white;
+        width: 220px;
+        z-index: 200;
+        padding-top: 13px;
+        align-items: stretch;
+    }
+
+    .sidebar-content {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        padding: 8px 24px;
+        height: auto;
+        margin-bottom: 0px;
+    }
+
+    .sidebar-content:hover {
+        background-color: rgb(235, 235, 235);
+    }
+
+    .sidebar-content img {
+        height: 24px;
+        margin-right: 24px;
+    }
+
+    .sidebar-content div {
+        font-size: 14px;
+    }
+}

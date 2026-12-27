@@ -1,0 +1,12 @@
+body {
+    height: 2000px;
+    font-family: sans-serif;
+    padding-top: 80px;
+    padding-left: 96px;
+    padding-right: 45px;
+}
+@media (min-width: 1200.1px) {
+    body {
+        padding-left: 264px;
+    }
+}
